@@ -1,0 +1,27 @@
+# Proteus backups, workspaces, and temporary exports
+Project Backups/
+*.workspace
+*.bak
+*.DBK
+*.bmp
+*.DO
+*.RGN
+*.EDF
+*.sts
+*.log
+*.LOG
+bestsave.rte
+*.erc*.txt
+
+# Superseded/local working copies
+buck_template.pdsprj
+/board_edge_140x90.dxf
+buck_schematic.png
+buck_schematic_after.png
+buck_pcb_*.png
+live_proteus_*.png
+
+# Intermediate build artifacts and unused test firmware
+firmware/build/*.elf
+firmware/voltmeter.c
+firmware/build/voltmeter.*
